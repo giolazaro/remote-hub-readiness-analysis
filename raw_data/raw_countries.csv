@@ -1,0 +1,251 @@
+country_name,country_code,region,subregion,population,area,languages,timezones
+Cook Islands,COK,Oceania,Polynesia,15040,236.0,"English, Cook Islands Māori",UTC-10:00
+Guinea,GIN,Africa,Western Africa,14363931,245857.0,French,UTC
+Christmas Island,CXR,Oceania,Australia and New Zealand,1692,135.0,English,UTC+07:00
+Togo,TGO,Africa,Western Africa,8095498,56785.0,French,UTC
+Taiwan,TWN,Asia,Eastern Asia,23317031,36197.0,Chinese,UTC+08:00
+Kyrgyzstan,KGZ,Asia,Central Asia,7281800,199951.0,"Kyrgyz, Russian",UTC+06:00
+Suriname,SUR,Americas,South America,616500,163820.0,Dutch,UTC-03:00
+Dominican Republic,DOM,Americas,Caribbean,10771504,48671.0,Spanish,UTC-04:00
+Guatemala,GTM,Americas,Central America,18079810,108889.0,Spanish,UTC-06:00
+Algeria,DZA,Africa,Northern Africa,47400000,2381741.0,Arabic,UTC+01:00
+Ukraine,UKR,Europe,Eastern Europe,32862000,603550.0,Ukrainian,UTC+02:00
+Saint Kitts and Nevis,KNA,Americas,Caribbean,51320,261.0,English,UTC-04:00
+Croatia,HRV,Europe,Southeast Europe,3866233,56594.0,Croatian,UTC+01:00
+Equatorial Guinea,GNQ,Africa,Middle Africa,1668768,28051.0,"French, Portuguese, Spanish",UTC+01:00
+Panama,PAN,Americas,Central America,4064780,75417.0,Spanish,UTC-05:00
+Belgium,BEL,Europe,Western Europe,11825551,30528.0,"German, French, Dutch",UTC+01:00
+Bouvet Island,BVT,Antarctic,,0,49.0,Norwegian,UTC+01:00
+Rwanda,RWA,Africa,Eastern Africa,14104969,26338.0,"English, French, Kinyarwanda",UTC+02:00
+French Southern and Antarctic Lands,ATF,Antarctic,,400,7747.0,French,UTC+05:00
+Cape Verde,CPV,Africa,Western Africa,491233,4033.0,Portuguese,UTC-01:00
+South Korea,KOR,Asia,Eastern Asia,51159889,100210.0,Korean,UTC+09:00
+Guam,GUM,Oceania,Micronesia,153836,549.0,"Chamorro, English, Spanish",UTC+10:00
+Andorra,AND,Europe,Southern Europe,88406,468.0,Catalan,UTC+01:00
+Senegal,SEN,Africa,Western Africa,18593258,196722.0,French,UTC
+Uruguay,URY,Americas,South America,3499451,181034.0,Spanish,UTC-03:00
+Republic of the Congo,COG,Africa,Middle Africa,6142180,342000.0,"French, Kikongo, Lingala",UTC+01:00
+Namibia,NAM,Africa,Southern Africa,3022401,825615.0,"Afrikaans, German, English, Herero, Khoekhoe, Kwangali, Lozi, Ndonga, Tswana",UTC+01:00
+Singapore,SGP,Asia,South-Eastern Asia,6110200,710.0,"English, Chinese, Malay, Tamil",UTC+08:00
+Finland,FIN,Europe,Northern Europe,5650325,338455.0,"Finnish, Swedish",UTC+02:00
+Egypt,EGY,Africa,Northern Africa,107271260,1002450.0,Arabic,UTC+02:00
+Palau,PLW,Oceania,Micronesia,16733,459.0,"English, Palauan",UTC+09:00
+American Samoa,ASM,Oceania,Polynesia,49710,199.0,"English, Samoan",UTC-11:00
+Antigua and Barbuda,ATG,Americas,Caribbean,103603,442.0,English,UTC-04:00
+Seychelles,SYC,Africa,Eastern Africa,122729,452.0,"Seychellois Creole, English, French",UTC+04:00
+Kuwait,KWT,Asia,Western Asia,4881254,17818.0,Arabic,UTC+03:00
+Greece,GRC,Europe,Southern Europe,10400720,131990.0,Greek,UTC+02:00
+Kiribati,KIR,Oceania,Micronesia,120740,811.0,"English, Gilbertese",UTC+12:00
+Cyprus,CYP,Europe,Southern Europe,1442614,9251.0,"Greek, Turkish",UTC+02:00
+Mali,MLI,Africa,Western Africa,22395489,1240192.0,French,UTC
+Bermuda,BMU,Americas,North America,64055,54.0,English,UTC-04:00
+Greenland,GRL,Americas,North America,56542,2166086.0,Greenlandic,UTC-04:00
+Eritrea,ERI,Africa,Eastern Africa,3607000,117600.0,"Arabic, English, Tigrinya",UTC+03:00
+Tanzania,TZA,Africa,Eastern Africa,68153004,947303.0,"English, Swahili",UTC+03:00
+Vietnam,VNM,Asia,South-Eastern Asia,101343800,331212.0,Vietnamese,UTC+07:00
+Chad,TCD,Africa,Middle Africa,19340757,1284000.0,"Arabic, French",UTC+01:00
+Ivory Coast,CIV,Africa,Western Africa,31719275,322463.0,French,UTC
+Georgia,GEO,Asia,Western Asia,4000921,69700.0,Georgian,UTC+04:00
+Isle of Man,IMN,Europe,Northern Europe,84530,572.0,"English, Manx",UTC+00:00
+South Georgia,SGS,Antarctic,,0,3903.0,English,UTC-02:00
+Bolivia,BOL,Americas,South America,11365333,1098581.0,"Aymara, Guaraní, Quechua, Spanish",UTC-04:00
+United States Minor Outlying Islands,UMI,Americas,North America,0,34.2,English,UTC-11:00
+Denmark,DNK,Europe,Northern Europe,6011488,43094.0,Danish,UTC-04:00
+Turkmenistan,TKM,Asia,Central Asia,7057841,488100.0,"Russian, Turkmen",UTC+05:00
+Niger,NER,Africa,Western Africa,26312034,1267000.0,French,UTC+01:00
+Micronesia,FSM,Oceania,Micronesia,105564,702.0,English,UTC+10:00
+Jersey,JEY,Europe,Northern Europe,103267,116.0,"English, French, Jèrriais",UTC+01:00
+Cayman Islands,CYM,Americas,Caribbean,84738,264.0,English,UTC-05:00
+Liechtenstein,LIE,Europe,Western Europe,40900,160.0,German,UTC+01:00
+Bosnia and Herzegovina,BIH,Europe,Southeast Europe,3422000,51209.0,"Bosnian, Croatian, Serbian",UTC+01:00
+France,FRA,Europe,Western Europe,66351959,543908.0,French,UTC-10:00
+French Polynesia,PYF,Oceania,Polynesia,279500,4167.0,French,UTC-10:00
+Kazakhstan,KAZ,Asia,Central Asia,20426568,2724900.0,"Kazakh, Russian",UTC+05:00
+Angola,AGO,Africa,Middle Africa,36170961,1246700.0,Portuguese,UTC+01:00
+New Zealand,NZL,Oceania,Australia and New Zealand,5324700,268838.0,"English, Māori, New Zealand Sign Language",UTC-11:00
+Puerto Rico,PRI,Americas,Caribbean,3203295,8870.0,"English, Spanish",UTC-04:00
+Saudi Arabia,SAU,Asia,Western Asia,35300280,2149690.0,Arabic,UTC+03:00
+Montenegro,MNE,Europe,Southeast Europe,623327,13812.0,Montenegrin,UTC+01:00
+South Africa,ZAF,Africa,Southern Africa,63100945,1221037.0,"Afrikaans, English, Southern Ndebele, Northern Sotho, Southern Sotho, Swazi, Tswana, Tsonga, Venda, Xhosa, Zulu",UTC+02:00
+Pakistan,PAK,Asia,Southern Asia,241499431,796095.0,"English, Urdu",UTC+05:00
+Sri Lanka,LKA,Asia,Southern Asia,21763170,65610.0,"Sinhala, Tamil",UTC+05:30
+Cameroon,CMR,Africa,Middle Africa,29442327,475442.0,"English, French",UTC+01:00
+Guernsey,GGY,Europe,Northern Europe,64781,78.0,"English, French, Guernésiais",UTC+00:00
+Liberia,LBR,Africa,Western Africa,5248621,111369.0,English,UTC
+United Arab Emirates,ARE,Asia,Western Asia,11294243,83600.0,Arabic,UTC+04:00
+Switzerland,CHE,Europe,Western Europe,9082848,41284.0,"French, Swiss German, Italian, Romansh",UTC+01:00
+Hungary,HUN,Europe,Central Europe,9539502,93028.0,Hungarian,UTC+01:00
+Libya,LBY,Africa,Northern Africa,7459000,1759540.0,Arabic,UTC+01:00
+Vanuatu,VUT,Oceania,Melanesia,321409,12189.0,"Bislama, English, French",UTC+11:00
+Wallis and Futuna,WLF,Oceania,Polynesia,11620,142.0,French,UTC+12:00
+Saint Lucia,LCA,Americas,Caribbean,184100,616.0,English,UTC-04:00
+Central African Republic,CAF,Africa,Middle Africa,6470307,622984.0,"French, Sango",UTC+01:00
+Tajikistan,TJK,Asia,Central Asia,10499000,143100.0,"Russian, Tajik",UTC+05:00
+Ireland,IRL,Europe,Northern Europe,5458600,70273.0,"English, Irish",UTC
+New Caledonia,NCL,Oceania,Melanesia,264596,18575.0,French,UTC+11:00
+Yemen,YEM,Asia,Western Asia,32684503,527968.0,Arabic,UTC+03:00
+Faroe Islands,FRO,Europe,Northern Europe,54885,1393.0,"Danish, Faroese",UTC+00:00
+Cuba,CUB,Americas,Caribbean,9748007,109884.0,Spanish,UTC-05:00
+Azerbaijan,AZE,Asia,Western Asia,10241722,86600.0,Azerbaijani,UTC+04:00
+Solomon Islands,SLB,Oceania,Melanesia,750325,28896.0,English,UTC+11:00
+Jamaica,JAM,Americas,Caribbean,2825544,10991.0,"English, Jamaican Patois",UTC-05:00
+Morocco,MAR,Africa,Northern Africa,36828330,446550.0,"Arabic, Berber",UTC
+Trinidad and Tobago,TTO,Americas,Caribbean,1367764,5130.0,English,UTC-04:00
+Mayotte,MYT,Africa,Eastern Africa,320901,374.0,French,UTC+03:00
+Niue,NIU,Oceania,Polynesia,1681,260.0,"English, Niuean",UTC-11:00
+Belize,BLZ,Americas,Central America,417634,22966.0,"Belizean Creole, English, Spanish",UTC-06:00
+China,CHN,Asia,Eastern Asia,1408280000,9706961.0,Chinese,UTC+08:00
+Samoa,WSM,Oceania,Polynesia,205557,2842.0,"English, Samoan",UTC+13:00
+British Virgin Islands,VGB,Americas,Caribbean,39471,151.0,English,UTC-04:00
+Sudan,SDN,Africa,Northern Africa,51662000,1886068.0,"Arabic, English",UTC+03:00
+Norfolk Island,NFK,Oceania,Australia and New Zealand,2188,36.0,"English, Norfuk",UTC+11:30
+Slovakia,SVK,Europe,Central Europe,5413813,49037.0,Slovak,UTC+01:00
+Burundi,BDI,Africa,Eastern Africa,12332788,27834.0,"French, Kirundi",UTC+02:00
+Marshall Islands,MHL,Oceania,Micronesia,42418,181.0,"English, Marshallese",UTC+12:00
+Austria,AUT,Europe,Central Europe,9200931,83871.0,German,UTC+01:00
+Mozambique,MOZ,Africa,Eastern Africa,34090466,801590.0,Portuguese,UTC+02:00
+Saint Vincent and the Grenadines,VCT,Americas,Caribbean,110872,389.0,English,UTC-04:00
+Papua New Guinea,PNG,Oceania,Melanesia,11781559,462840.0,"English, Hiri Motu, Tok Pisin",UTC+10:00
+Turkey,TUR,Asia,Western Asia,85664944,783562.0,Turkish,UTC+03:00
+Kosovo,UNK,Europe,Southeast Europe,1585566,10908.0,"Albanian, Serbian",UTC+01:00
+Grenada,GRD,Americas,Caribbean,109021,344.0,English,UTC-04:00
+Cambodia,KHM,Asia,South-Eastern Asia,17577760,181035.0,Khmer,UTC+07:00
+Portugal,PRT,Europe,Southern Europe,10749635,92090.0,Portuguese,UTC-01:00
+United Kingdom,GBR,Europe,Northern Europe,69281437,244376.0,English,UTC-08:00
+Nigeria,NGA,Africa,Western Africa,223800000,923768.0,English,UTC+01:00
+Anguilla,AIA,Americas,Caribbean,16010,91.0,English,UTC-04:00
+Northern Mariana Islands,MNP,Oceania,Micronesia,47329,464.0,"Carolinian, Chamorro, English",UTC+10:00
+Israel,ISR,Asia,Western Asia,10134800,21937.0,"Arabic, Hebrew",UTC+02:00
+French Guiana,GUF,Americas,South America,292354,83534.0,French,UTC-03:00
+Lebanon,LBN,Asia,Western Asia,5490000,10452.0,"Arabic, French",UTC+02:00
+Japan,JPN,Asia,Eastern Asia,123210000,377930.0,Japanese,UTC+09:00
+Gambia,GMB,Africa,Western Africa,2422712,10689.0,English,UTC+00:00
+Saint Martin,MAF,Americas,Caribbean,31496,53.0,French,UTC-04:00
+Guinea-Bissau,GNB,Africa,Western Africa,1781308,36125.0,"Portuguese, Upper Guinea Creole",UTC
+Laos,LAO,Asia,South-Eastern Asia,7647000,236800.0,Lao,UTC+07:00
+North Macedonia,MKD,Europe,Southeast Europe,1822612,25713.0,Macedonian,UTC+01:00
+Qatar,QAT,Asia,Western Asia,3173024,11586.0,Arabic,UTC+03:00
+Zambia,ZMB,Africa,Eastern Africa,19693423,752612.0,English,UTC+02:00
+Barbados,BRB,Americas,Caribbean,267800,430.0,English,UTC-04:00
+Vatican City,VAT,Europe,Southern Europe,882,0.49,"Italian, Latin",UTC+01:00
+Italy,ITA,Europe,Southern Europe,58927633,301336.0,"Italian, Catalan",UTC+01:00
+Comoros,COM,Africa,Eastern Africa,919901,1862.0,"Arabic, French, Comorian",UTC+03:00
+Albania,ALB,Europe,Southeast Europe,2363314,28748.0,Albanian,UTC+01:00
+Gibraltar,GIB,Europe,Southern Europe,38000,6.0,English,UTC+01:00
+Mongolia,MNG,Asia,Eastern Asia,3544835,1564110.0,Mongolian,UTC+07:00
+Tonga,TON,Oceania,Polynesia,100179,747.0,"English, Tongan",UTC+13:00
+Madagascar,MDG,Africa,Eastern Africa,31727042,587041.0,"French, Malagasy",UTC+03:00
+Saint Pierre and Miquelon,SPM,Americas,North America,5819,242.0,French,UTC-03:00
+"Saint Helena, Ascension and Tristan da Cunha",SHN,Africa,Western Africa,5651,394.0,English,UTC+00:00
+Monaco,MCO,Europe,Western Europe,38423,2.02,French,UTC+01:00
+Brazil,BRA,Americas,South America,213421037,8515767.0,Portuguese,UTC-05:00
+Australia,AUS,Oceania,Australia and New Zealand,27536874,7692024.0,English,UTC+05:00
+Guyana,GUY,Americas,South America,772975,214969.0,English,UTC-04:00
+Slovenia,SVN,Europe,Central Europe,2130638,20273.0,Slovene,UTC+01:00
+San Marino,SMR,Europe,Southern Europe,34132,61.0,Italian,UTC+01:00
+Tokelau,TKL,Oceania,Polynesia,2608,12.0,"English, Samoan, Tokelauan",UTC+13:00
+Palestine,PSE,Asia,Western Asia,5483450,6220.0,Arabic,UTC+02:00
+Bhutan,BTN,Asia,Southern Asia,784043,38394.0,Dzongkha,UTC+06:00
+Sint Maarten,SXM,Americas,Caribbean,41349,34.0,"English, French, Dutch",UTC-04:00
+Philippines,PHL,Asia,South-Eastern Asia,114123600,342353.0,"English, Filipino",UTC+08:00
+Chile,CHL,Americas,South America,20206953,756102.0,Spanish,UTC-06:00
+Martinique,MTQ,Americas,Caribbean,349925,1128.0,French,UTC-04:00
+Haiti,HTI,Americas,Caribbean,11867032,27750.0,"French, Haitian Creole",UTC-05:00
+Heard Island and McDonald Islands,HMD,Antarctic,,0,412.0,English,UTC+05:00
+Antarctica,ATA,Antarctic,,1300,14000000.0,,UTC-03:00
+São Tomé and Príncipe,STP,Africa,Middle Africa,209607,964.0,Portuguese,UTC
+Macau,MAC,Asia,Eastern Asia,685900,30.0,"Portuguese, Chinese",UTC+08:00
+Mauritius,MUS,Africa,Eastern Africa,1243741,2040.0,"English, French, Mauritian Creole",UTC+04:00
+Bahrain,BHR,Asia,Western Asia,1594654,765.0,Arabic,UTC+03:00
+Mexico,MEX,Americas,North America,130575786,1964375.0,Spanish,UTC-08:00
+Pitcairn Islands,PCN,Oceania,Polynesia,35,47.0,English,UTC-08:00
+Argentina,ARG,Americas,South America,46735004,2780400.0,"Guaraní, Spanish",UTC-03:00
+Nepal,NPL,Asia,Southern Asia,29911840,147181.0,Nepali,UTC+05:45
+Sweden,SWE,Europe,Northern Europe,10605098,450295.0,Swedish,UTC+01:00
+Sierra Leone,SLE,Africa,Western Africa,9077691,71740.0,English,UTC
+Eswatini,SWZ,Africa,Southern Africa,1235549,17364.0,"English, Swazi",UTC+02:00
+Spain,ESP,Europe,Southern Europe,49315949,505992.0,"Spanish, Catalan, Basque, Galician",UTC
+Colombia,COL,Americas,South America,53057212,1141748.0,Spanish,UTC-05:00
+Turks and Caicos Islands,TCA,Americas,Caribbean,50828,948.0,English,UTC-04:00
+Djibouti,DJI,Africa,Eastern Africa,1066809,23200.0,"Arabic, French",UTC+03:00
+Nauru,NRU,Oceania,Micronesia,11680,21.0,"English, Nauru",UTC+12:00
+El Salvador,SLV,Americas,Central America,6029976,21041.0,Spanish,UTC-06:00
+Åland Islands,ALA,Europe,Northern Europe,30654,1580.0,Swedish,UTC+02:00
+Guadeloupe,GLP,Americas,Caribbean,378561,1628.0,French,UTC-04:00
+Honduras,HND,Americas,Central America,9892632,112492.0,Spanish,UTC-06:00
+Kenya,KEN,Africa,Eastern Africa,53330978,580367.0,"English, Swahili",UTC+03:00
+Malta,MLT,Europe,Southern Europe,574250,316.0,"English, Maltese",UTC+01:00
+Latvia,LVA,Europe,Northern Europe,1829000,64559.0,Latvian,UTC+02:00
+Gabon,GAB,Africa,Middle Africa,2469296,267668.0,French,UTC+01:00
+Hong Kong,HKG,Asia,Eastern Asia,7527500,1104.0,"English, Chinese",UTC+08:00
+Svalbard and Jan Mayen,SJM,Europe,Northern Europe,2530,61399.0,Norwegian,UTC+01:00
+Tuvalu,TUV,Oceania,Polynesia,10643,26.0,"English, Tuvaluan",UTC+12:00
+Timor-Leste,TLS,Asia,South-Eastern Asia,1391221,14874.0,"Portuguese, Tetum",UTC+09:00
+Western Sahara,ESH,Africa,Northern Africa,600904,266000.0,"Berber, Hassaniya, Spanish",UTC+00:00
+Lesotho,LSO,Africa,Southern Africa,2116427,30355.0,"English, Sotho",UTC+02:00
+United States,USA,Americas,North America,340110988,9525067.0,English,UTC-12:00
+Thailand,THA,Asia,South-Eastern Asia,65859640,513120.0,Thai,UTC+07:00
+British Indian Ocean Territory,IOT,Africa,Eastern Africa,0,60.0,English,UTC+06:00
+India,IND,Asia,Southern Asia,1417492000,3287263.0,"English, Hindi, Tamil",UTC+05:30
+Lithuania,LTU,Europe,Northern Europe,2894886,65300.0,Lithuanian,UTC+02:00
+Montserrat,MSR,Americas,Caribbean,4386,102.0,English,UTC-04:00
+Zimbabwe,ZWE,Africa,Southern Africa,17073087,390757.0,"Chibarwe, English, Kalanga, Khoisan, Ndau, Northern Ndebele, Chewa, Shona, Sotho, Tonga, Tswana, Tsonga, Venda, Xhosa, Zimbabwean Sign Language",UTC+02:00
+Falkland Islands,FLK,Americas,South America,3662,12173.0,English,UTC-04:00
+Maldives,MDV,Asia,Southern Asia,515132,300.0,Maldivian,UTC+05:00
+Tunisia,TUN,Africa,Northern Africa,11972169,163610.0,Arabic,UTC+01:00
+Estonia,EST,Europe,Northern Europe,1369995,45227.0,Estonian,UTC+02:00
+Bangladesh,BGD,Asia,Southern Asia,169828911,147570.0,Bengali,UTC+06:00
+Uzbekistan,UZB,Asia,Central Asia,37859698,447400.0,"Russian, Uzbek",UTC+05:00
+Ghana,GHA,Africa,Western Africa,33742380,238533.0,English,UTC
+Norway,NOR,Europe,Northern Europe,5606944,386224.0,"Norwegian Nynorsk, Norwegian Bokmål, Sami",UTC+01:00
+Somalia,SOM,Africa,Eastern Africa,19655000,637657.0,"Arabic, Somali",UTC+03:00
+Bahamas,BHS,Americas,Caribbean,398165,13943.0,English,UTC-05:00
+Oman,OMN,Asia,Western Asia,5343630,309500.0,Arabic,UTC+04:00
+Luxembourg,LUX,Europe,Western Europe,681973,2586.0,"German, French, Luxembourgish",UTC+01:00
+Iraq,IRQ,Asia,Western Asia,46118793,438317.0,"Arabic, Aramaic, Sorani",UTC+03:00
+United States Virgin Islands,VIR,Americas,Caribbean,87146,347.0,English,UTC-04:00
+Mauritania,MRT,Africa,Western Africa,4927532,1030700.0,Arabic,UTC
+Canada,CAN,Americas,North America,41651653,9984670.0,"English, French",UTC-08:00
+Myanmar,MMR,Asia,South-Eastern Asia,51316756,676578.0,Burmese,UTC+06:30
+Malaysia,MYS,Asia,South-Eastern Asia,34231700,330803.0,"English, Malay",UTC+08:00
+Cocos (Keeling) Islands,CCK,Oceania,Australia and New Zealand,593,14.0,English,UTC+06:30
+Caribbean Netherlands,BES,Americas,Caribbean,31980,328.0,"English, Dutch, Papiamento",UTC-04:00
+Uganda,UGA,Africa,Eastern Africa,45905417,241550.0,"English, Swahili",UTC+03:00
+Iran,IRN,Asia,Southern Asia,85961000,1648195.0,Persian (Farsi),UTC+03:30
+Curaçao,CUW,Americas,Caribbean,156115,444.0,"English, Dutch, Papiamento",UTC-04:00
+Romania,ROU,Europe,Southeast Europe,19036031,238391.0,Romanian,UTC+02:00
+Syria,SYR,Asia,Western Asia,25620000,185180.0,Arabic,UTC+02:00
+Fiji,FJI,Oceania,Melanesia,900869,18272.0,"English, Fijian, Fiji Hindi",UTC+12:00
+Aruba,ABW,Americas,Caribbean,107566,180.0,"Dutch, Papiamento",UTC-04:00
+Netherlands,NLD,Europe,Western Europe,18100436,41865.0,Dutch,UTC+01:00
+Peru,PER,Americas,South America,34350244,1285216.0,"Aymara, Quechua, Spanish",UTC-05:00
+Réunion,REU,Africa,Eastern Africa,896175,2511.0,French,UTC+04:00
+Botswana,BWA,Africa,Southern Africa,2359609,582000.0,"English, Tswana",UTC+02:00
+Afghanistan,AFG,Asia,Southern Asia,43844000,652230.0,"Dari, Pashto, Turkmen",UTC+04:30
+Serbia,SRB,Europe,Southeast Europe,6567783,77589.0,Serbian,UTC+01:00
+Czechia,CZE,Europe,Central Europe,10882341,78865.0,"Czech, Slovak",UTC+01:00
+Dominica,DMA,Americas,Caribbean,67408,751.0,English,UTC-04:00
+Poland,POL,Europe,Central Europe,37392000,312679.0,Polish,UTC+01:00
+Benin,BEN,Africa,Western Africa,13224860,112622.0,French,UTC+01:00
+Moldova,MDA,Europe,Eastern Europe,2749076,33847.0,Romanian,UTC+02:00
+Russia,RUS,Europe,Eastern Europe,146028325,17098246.0,Russian,UTC+03:00
+Saint Barthélemy,BLM,Americas,Caribbean,10562,21.0,French,UTC-04:00
+Indonesia,IDN,Asia,South-Eastern Asia,284438782,1904569.0,Indonesian,UTC+07:00
+Nicaragua,NIC,Americas,Central America,6803886,130373.0,Spanish,UTC-06:00
+Armenia,ARM,Asia,Western Asia,3076200,29743.0,Armenian,UTC+04:00
+Belarus,BLR,Europe,Eastern Europe,9109280,207600.0,"Belarusian, Russian",UTC+03:00
+Ethiopia,ETH,Africa,Eastern Africa,111652998,1104300.0,Amharic,UTC+03:00
+Costa Rica,CRI,Americas,Central America,5309625,51100.0,Spanish,UTC-06:00
+Jordan,JOR,Asia,Western Asia,11734000,89342.0,Arabic,UTC+03:00
+Germany,DEU,Europe,Western Europe,83491249,357114.0,German,UTC+01:00
+Ecuador,ECU,Americas,South America,18103660,276841.0,Spanish,UTC-06:00
+North Korea,PRK,Asia,Eastern Asia,25950000,120538.0,Korean,UTC+09:00
+Iceland,ISL,Europe,Northern Europe,391810,103000.0,Icelandic,UTC
+South Sudan,SSD,Africa,Middle Africa,15786898,619745.0,English,UTC+03:00
+Malawi,MWI,Africa,Eastern Africa,20734262,118484.0,"English, Chewa",UTC+02:00
+Burkina Faso,BFA,Africa,Western Africa,24070553,272967.0,French,UTC
+DR Congo,COD,Africa,Middle Africa,112832000,2344858.0,"French, Kikongo, Lingala, Tshiluba, Swahili",UTC+01:00
+Venezuela,VEN,Americas,South America,28517000,916445.0,Spanish,UTC-04:00
+Brunei,BRN,Asia,South-Eastern Asia,455500,5765.0,Malay,UTC+08:00
+Paraguay,PRY,Americas,South America,6109644,406752.0,"Guaraní, Spanish",UTC-04:00
+Bulgaria,BGR,Europe,Southeast Europe,6437360,110879.0,Bulgarian,UTC+02:00
